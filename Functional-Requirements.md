@@ -9,6 +9,9 @@
 3. View Posts:
     1. Filter by tags
     2. Respond to Post
-
+4. Personalization:
+    1. select tags to follow
+    2. select posts to watch
+    3. friends / groups
 
 
