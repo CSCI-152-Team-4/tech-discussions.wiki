@@ -1,5 +1,3 @@
-## Functional Requirements here...
-
 1. Authentication:
     1. Login
     2. Signup 
