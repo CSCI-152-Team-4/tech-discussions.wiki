@@ -1,1 +1,2 @@
-![WebWireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/WebWireframe.png)![Mobile Wireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/MobileWireframe.png)wireframe
+![Mobile Wireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/MobileWireframe.png)
+![WebWireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/WebWireframe.png)
