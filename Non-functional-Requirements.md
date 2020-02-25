@@ -1,1 +1,1 @@
-# here
+For non-functional requirements, this projects scalability will be able to hold thousands of posts. Compatibility will be that the project will be displayed both on website on desktop as well as on mobile that one can download the website like an app. As for security, user passwords will be hashed. 
