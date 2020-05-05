@@ -1,0 +1,1 @@
+![Entity Relationship Diagram](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/entityRelationshipDiagram.png)
