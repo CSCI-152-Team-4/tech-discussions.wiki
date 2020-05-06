@@ -1,5 +1,7 @@
 # Welcome to the tech-discussions wiki!
 
+#### NOTE: We have shifted our focus more son on coding implementation rather than documentation. The documentation is brief and gives a brief overview on what our project includes. Everything stated in this wiki is reflected in the project files located on the master branch. 
+
 This wiki will be used primarily for record keeping. Any suggestions on what should be added or removed are welcome.
 
 ### Description: 
