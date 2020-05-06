@@ -29,3 +29,14 @@
     1. Add friends through friend codes
     2. Message friends
 
+## Currently Completed Features as of 5/4/20
+
+- [x] Able to post questions or discussions
+- [x] Reply and comment to posts
+- [x] Login and Register (with Authentication)
+- [x] Change password and delete account
+- [x] Add friends through friend codes
+- [x] Private messages with friends
+- [x] Search posts
+
+
