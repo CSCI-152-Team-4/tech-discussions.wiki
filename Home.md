@@ -9,7 +9,7 @@
 * [8. Sequence Diagram](https://github.com/CSCI-152-Team-4/tech-discussions/wiki/Sequence-Diagram)
 <hr />
 
-#### NOTE: We have shifted our focus more son on coding implementation rather than documentation. The documentation is brief and gives a brief overview on what our project includes. Everything stated in this wiki is reflected in the project files located on the master branch. 
+#### NOTE: Our focus has shifted towards coding implementation rather than documentation. The documentation is brief and gives a brief overview on what our project includes. Everything stated in this wiki is reflected in the project files located on the master branch. 
 
 # Welcome to the tech-discussions wiki!
 
