@@ -9,5 +9,7 @@
 * [8. Sequence Diagram](https://github.com/CSCI-152-Team-4/tech-discussions/wiki/Sequence-Diagram)
 <hr />
 
+### NOTE: First wire frame is the mobile layout of our web application and the second wire frame is the website layout of our web application.
+
 ![Mobile Wireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/Mobile%20Wireframe.png)
 ![WebWireframe](https://raw.githubusercontent.com/RicardoMartinezRamos/IDKMan/master/wireframe.png)
